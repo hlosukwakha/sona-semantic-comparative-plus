@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sona-sa-comparative"
+version = "0.3.1"
+description = "Extended comparative semantic analysis pipeline for SONA 2025 vs 2026."
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
