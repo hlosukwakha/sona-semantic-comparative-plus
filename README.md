@@ -1,4 +1,4 @@
-# SONA 2025 vs 2026 — Comparative Semantic Analysis (Extended)
+# SONA 2025 vs 2026 — Comparative Semantic Analysis 
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Make](https://img.shields.io/badge/Make-automation-6D00CC?logo=gnu&logoColor=white)
@@ -11,6 +11,9 @@
 ![ReportLab](https://img.shields.io/badge/ReportLab-PDF-0A66C2)
 ![WordCloud](https://img.shields.io/badge/wordcloud-visualisation-8A2BE2)
 ![VADER](https://img.shields.io/badge/VADER-sentiment-222222)
+
+### Blog:
+https://thecloudsupportengineer.com/reading-the-state-of-the-nation-with-large-small-models-sona-2025-vs-2026/
 
 A GitHub-ready pipeline to run the **same semantic analyses** on:
 
